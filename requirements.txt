@@ -1,0 +1,6 @@
+matplotlib
+scipy
+tqdm
+boto3
+numpy
+PyYAML
